@@ -1,1 +1,1 @@
-Welcome to the **wordlist** wiki! This wiki includes information about how can you use this wordlists?
+Welcome to the **wordlist** wiki!
