@@ -1,0 +1,1 @@
+You can hack Wireless Networks, accounts, and other things (FTP etc.)
